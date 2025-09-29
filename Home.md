@@ -7,17 +7,21 @@ A tile-based puzzle adventure where the player navigates grid-based rooms, strat
 ### 1. Start Screen
 
 Visuals: Title logo, background depicting lasers bouncing off mirrors.  
+  
 Options: Start Game, Continue, Settings.  
+  
 Music: Futuristic ambient tones.  
 
 ### 2. Tutorial Level
 
 Objective: Teach basic movement and interaction.  
+  
 Tiles/Objects:  
-Player Start Tile   
-Button
-Power Socket
-Door
+  
+- Player Start Tile   
+- Button
+- Power Socket
+- Door
   
 Mechanics Introduced: 
    
