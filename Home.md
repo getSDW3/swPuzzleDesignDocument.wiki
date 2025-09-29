@@ -63,15 +63,17 @@ Unlock the door.
   
 Advance to the next level.  
 
-### 5. Level Example: “Mirror Maze”
+### 5. Level Example: “Title Pending”
 
-Goal: Use mirrors to redirect a laser to a receiver. 
-Tiles:  
-Laser Emitter (fixed)  
-Button (fixed)  
-3 Movable Mirrors  
-Laser Receiver  
-Door  
+Goal: Use mirrors to redirect a laser to a receiver.  
+  
+Tiles/Objects:  
+  
+- Laser Emitter (fixed)  
+- Button (fixed)  
+- 3 Mirrors  
+- Laser Receiver (fixed)  
+- Door  
   
 Challenge: Avoid walls and use limited mirrors to complete the path.  
 
