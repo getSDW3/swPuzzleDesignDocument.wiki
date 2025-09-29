@@ -54,9 +54,13 @@ Obstacles:
 ### 4. Gameplay Loop
 
 Explore the room.  
+  
 Interact with devices (move, rotate, activate).  
-Solve the puzzle by aligning lasers to hit receivers and/or activate buttons.  
+  
+Solve the puzzle by activating buttons and/or aligning lasers to hit receivers.  
+  
 Unlock the door.  
+  
 Advance to the next level.  
 
 ### 5. Level Example: “Mirror Maze”
@@ -74,17 +78,24 @@ Challenge: Avoid walls and use limited mirrors to complete the path.
 ### 6. Advanced Mechanics (Later Levels)
 
 Color-coded Power: Only activate matching color devices.  
+  
 Splitters: Divide one laser into multiple beams.  
 
 ### 7. Victory Screen
 
 Visuals: Door opens, player walks through.  
+  
 Stats: Time taken, devices used, bonus objectives.  
+  
 Options: Next Level, Replay, Main Menu.  
+  
 
 ### 8. Art Style
 
 Top-down 2D grid  
+  
 Clean, futuristic aesthetic  
+  
 Color-coded elements for clarity  
+  
 Subtle animations for devices and lasers  
