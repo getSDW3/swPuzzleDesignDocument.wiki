@@ -25,11 +25,11 @@ Tiles/Objects:
   
 Mechanics Introduced: 
    
-Walking with arrow/WASD keys.  
-Pushing buttons.  
-Activating power sockets.
-Opening doors (via power sockets)
-Picking up and placing devices.  
+- Walking with arrow/WASD keys.  
+- Pushing buttons.  
+- Activating power sockets.
+- Opening doors (via power sockets).
+- Picking up and placing devices.  
 
 ### 3. Level Structure
 
