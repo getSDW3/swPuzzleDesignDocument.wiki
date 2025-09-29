@@ -18,9 +18,9 @@ Player Start Tile
 Button
 Power Socket
 Door
-
   
-Mechanics Introduced:  
+Mechanics Introduced: 
+   
 Walking with arrow/WASD keys.  
 Pushing buttons.  
 Activating power sockets.
@@ -29,19 +29,23 @@ Picking up and placing devices.
 
 ### 3. Level Structure
 
-Each level consists of:  
-Grid Layout (e.g., 10x10 tiles)  
-Player Start Position  
+-Each level consists of:  
+  
+-Grid Layout (e.g., 10x10 tiles)  
+  
+-Player Start Position  
+  
 Devices:  
-Laser Emitters: Fire a laser that extends until it hits something.  
-Mirrors: Reflect lasers at 90° angles.  
-Buttons: Provide power when activated by player or objects.  
-Receivers: Must be hit by a laser to generate power.  
-Power Sockets: Transfer power to other connected power sockets and devices.  
+  
+-Laser Emitters: Fire a laser that extends until it hits something.  
+-Mirrors: Reflect lasers at 90° angles.  
+-Buttons: Provide power when activated by player or objects.  
+-Receivers: Must be hit by a laser to generate power.  
+-Power Sockets: Transfer power to other connected power sockets and devices.  
   
 Obstacles:  
-Walls  
-Lasers  
+-Walls  
+-Lasers  
 
 ### 4. Gameplay Loop
 
