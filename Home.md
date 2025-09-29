@@ -29,11 +29,11 @@ Picking up and placing devices.
 
 ### 3. Level Structure
 
-- Each level consists of:  
+Each level consists of:  
   
-- Grid Layout (e.g., 10x10 tiles)  
+Grid Layout (e.g., 10x10 tiles)  
   
-- Player Start Position  
+Player Start Position  
   
 Devices:  
   
