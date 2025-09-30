@@ -60,6 +60,8 @@
     
  - Power Sockets: Transfer power to other connected power sockets and devices.  
  <img width="128" height="128" alt="socket_lg" src="https://github.com/user-attachments/assets/4cd5ba18-d688-433b-b7b5-15dc273dc414" />   
+
+ - Locked Devices: Devices which start the level on a tile with a red outline are "locked" and cannot be picked up or moved.
     
     
  Obstacles:  
