@@ -39,15 +39,27 @@ Each level consists of:
   
 Grid Layout (e.g., 10x10 tiles)  
   
-Player Start Position  
+Player Start Position
+
+Door  
   
 Devices:  
   
 - Laser Emitters: Fire a laser that extends until it hits something.  
+<img width="128" height="128" alt="emitter_lg" src="https://github.com/user-attachments/assets/67e94cad-e4a6-4667-b890-18027e419114" />
+
 - Mirrors: Reflect lasers at 90° angles.  
+<img width="128" height="128" alt="mirror_lg" src="https://github.com/user-attachments/assets/25a4a232-a7f6-414f-80fe-93fca9e754d1" />
+
 - Buttons: Provide power when activated by player or objects.  
+<img width="128" height="128" alt="button_lg" src="https://github.com/user-attachments/assets/24df049d-3966-4027-a8f1-efaacf6289ec" />
+
 - Receivers: Must be hit by a laser to generate power.  
+<img width="128" height="128" alt="receiver_lg" src="https://github.com/user-attachments/assets/ca797e0b-8c21-4761-a6ae-d10feb4cd540" />
+
 - Power Sockets: Transfer power to other connected power sockets and devices.  
+<img width="128" height="128" alt="socket_lg" src="https://github.com/user-attachments/assets/4cd5ba18-d688-433b-b7b5-15dc273dc414" />
+
   
 Obstacles:  
 - Walls  
