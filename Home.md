@@ -61,7 +61,7 @@ Devices:
 <img width="128" height="128" alt="socket_lg" src="https://github.com/user-attachments/assets/4cd5ba18-d688-433b-b7b5-15dc273dc414" />
 
   
-Obstacles:  
+#### Obstacles:  
 - Walls  
 - Lasers  
 
