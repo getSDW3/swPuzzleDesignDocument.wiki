@@ -82,7 +82,7 @@
 
  Goal: Use mirrors to redirect a laser to a receiver.  
    
-<img width="1280" height="1024" alt="example_mirror" src="https://github.com/user-attachments/assets/96034b14-e083-4b87-8526-a6fe298fd438" />  
+<img width="640" height="512" alt="example_mirror" src="https://github.com/user-attachments/assets/96034b14-e083-4b87-8526-a6fe298fd438" />  
   
  Tiles/Objects:  
    
