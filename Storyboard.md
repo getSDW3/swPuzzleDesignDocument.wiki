@@ -1,4 +1,5 @@
 # 🎮 Game Title: FraymeWork
+
 ## 🧩 Game Concept
 > A tile-based puzzle adventure where the player navigates grid-based rooms, strategically placing and rotating devices (e.g. lasers, mirrors, buttons) to activate other devices and unlock doors leading to the next level.
 
@@ -107,16 +108,14 @@
 
  Visuals: Door opens, player walks through.  
    
- Stats: Time taken, devices used, bonus objectives.  
-   
- Options: Next Level, Replay, Main Menu.  
+ Options: Next Level, Main Menu.  
    
 
  ### 8. Art Style
 
  Top-down 2D grid  
    
- Clean, futuristic aesthetic  
+ Clean, futuristic, pixel art aesthetic  
    
  Color-coded elements for clarity  
    
