@@ -6,7 +6,7 @@
 5. The player must walk into the opened door in order to clear the level.
 
 
-# Color-Coded power Rules
+# Color-Coded Power Rules
 1. Color emitters/receivers must receive power that is either same color or colorless in order to be activated
 2. Color doors must receive power that is the same color in order to be opened
 2. Color emitters/buttons create lasers/power of the same color
