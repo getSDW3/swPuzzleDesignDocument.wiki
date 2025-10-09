@@ -1,13 +1,20 @@
 # General Rules
-1. Objects that start on red-outlined tiles are "locked" and cannot be moved.
-2. Mirrors reflect lasers at only 90 degree angles.
-3. Lasers extend in a straight line until they hit something.
-4. If the player hits a laser, they will die, and the level will be reset.
-5. The player must walk into the opened door in order to clear the level.
-
+  
+1. Objects that start on red-outlined tiles are "locked" and cannot be moved  
+  
+2. Mirrors reflect lasers at only 90 degree angles  
+  
+3. Lasers extend in a straight line until they hit something  
+  
+4. If the player hits a laser upon activation, they will die, and the level will be reset  
+  
+5. Lasers act as barriers that the player cannot walk through  
+  
+6. The player must walk into the opened door in order to clear the level  
+  
 
 # Color-Coded Power
-
+  
 1a. "Colorless" power is a light cyan color  
 1b. Colorless buttons output "Colorless" power  
   
