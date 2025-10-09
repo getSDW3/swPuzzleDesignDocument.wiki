@@ -7,10 +7,19 @@
 
 
 # Color-Coded Power
-1. Color emitters/receivers must receive power that is either same color or colorless in order to be activated
-2. Color doors must receive power that is the same color in order to be opened
-2. Color emitters/buttons create lasers/power of the same color
-3. Colorless emitters/receivers/doors can be activated by power of any color
-4. Lasers created by colorless emitters will be the same color as the power used to activate
-5. Power transferred by colorless receivers will be the same color as the laser used to activate
-6. Colorless buttons create colorless power
+
+1a. "Colorless" power is a light cyan color
+1b. Colorless buttons output "Colorless" power
+
+2a. Colorless emitters/receivers/doors can be activated by power of any color
+2b. Power output from colorless emitters/receivers is the same color as the power input
+
+3. Color buttons output power of the same color
+
+4a. Color emitters must receive input power that is either same color or colorless in order to be activated
+4b. Color emitters output lasers of the same color
+
+5a. Color receivers must receive input power that is the same color in order to be activated
+5b. Color receivers output power of the same color
+
+7. Color doors must receive input power that is the same color in order to be opened
