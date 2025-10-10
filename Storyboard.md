@@ -53,6 +53,8 @@
  - Mirrors: Reflect lasers at 90° angles.  
  <img width="128" height="128" alt="mirror_lg" src="https://github.com/user-attachments/assets/25a4a232-a7f6-414f-80fe-93fca9e754d1" />   
     
+<img width="256" height="256" alt="mirror_in_action" src="https://github.com/user-attachments/assets/e743d25e-90d2-4760-abd9-99994b370b02" />
+
  - Buttons: Provide power when activated by player or objects.  
  <img width="128" height="128" alt="button_lg" src="https://github.com/user-attachments/assets/24df049d-3966-4027-a8f1-efaacf6289ec" />   
     
