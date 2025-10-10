@@ -50,8 +50,7 @@
  - Laser Emitters: Fire a laser that extends until it hits something.  
  <img width="128" height="128" alt="emitter_lg" src="https://github.com/user-attachments/assets/67e94cad-e4a6-4667-b890-18027e419114" />   
     
- - Mirrors: Reflect lasers at 90° angles.  
- <img width="128" height="128" alt="mirror_lg" src="https://github.com/user-attachments/assets/25a4a232-a7f6-414f-80fe-93fca9e754d1" />   
+ - Mirrors: Reflect lasers at 90° angles.
     
 <img width="256" height="256" alt="mirror_in_action" src="https://github.com/user-attachments/assets/e743d25e-90d2-4760-abd9-99994b370b02" />
 
