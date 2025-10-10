@@ -59,27 +59,30 @@
 
 
     
- - Laser Emitters: Fire a laser that extends until it hits something.  
+ - <u>Laser Emitter</u>: Fire a laser that extends until it hits something.  
    
-<img width="256" height="128" alt="emmitter_in_action" src="https://github.com/user-attachments/assets/04d4d5d8-29c2-4861-8533-875115a64826" />
-
+   <img width="512" height="128" alt="emitter_in_action" src="https://github.com/user-attachments/assets/43ec4bc4-0464-4e59-87b5-c000bd74e9eb" />  
     
- - Mirrors: Reflect lasers at 90° angles.
+ - <u>Mirror</u>: Reflect lasers at 90° angles.  
     
-<img width="256" height="256" alt="mirror_in_action" src="https://github.com/user-attachments/assets/1a4de46b-a1d0-4118-891b-15e2d8c4b739" />
-
-
- - Buttons: Provide power when activated by player or objects.  
- <img width="128" height="128" alt="button_lg" src="https://github.com/user-attachments/assets/24df049d-3966-4027-a8f1-efaacf6289ec" />   
+   <img width="256" height="256" alt="mirror_in_action" src="https://github.com/user-attachments/assets/1a4de46b-a1d0-4118-891b-15e2d8c4b739" />  
+  
+ - <u>Button</u>: Provide power when activated by player or objects.  
+  
+   <img width="256" height="256" alt="button_in_action" src="https://github.com/user-attachments/assets/b43242cc-39db-4485-aea7-8065c2722733" />  
+  
+ - <u>Receiver</u>: Must be hit by a laser to generate power.  
+  
+   <img width="256" height="256" alt="receiver_in_action" src="https://github.com/user-attachments/assets/a8fcb167-7219-48d8-9484-97e9305722fd" />  
+  
+ - <u>Power Socket</u>: Transfer power to other connected power sockets and devices.  
+  
+   <img width="256" height="384" alt="socket_in_action" src="https://github.com/user-attachments/assets/f1524075-df95-4057-8a52-65615062789f" />  
+  
+ - <u>Locked Device</u>: Devices which start the level on a tile with a red outline are "locked" and cannot be picked up or moved.  
     
- - Receivers: Must be hit by a laser to generate power.  
- <img width="128" height="128" alt="receiver_lg" src="https://github.com/user-attachments/assets/ca797e0b-8c21-4761-a6ae-d10feb4cd540" />   
-    
- - Power Sockets: Transfer power to other connected power sockets and devices.  
- <img width="128" height="128" alt="socket_lg" src="https://github.com/user-attachments/assets/4cd5ba18-d688-433b-b7b5-15dc273dc414" />   
-
- - Locked Devices: Devices which start the level on a tile with a red outline are "locked" and cannot be picked up or moved.
-    
+   <img width="128" height="128" alt="lock_in_action" src="https://github.com/user-attachments/assets/f644b492-e499-4111-a13b-3971975df3e0" />  
+  
     
  Obstacles:  
  - Walls  
