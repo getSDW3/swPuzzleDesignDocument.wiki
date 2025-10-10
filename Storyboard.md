@@ -39,19 +39,19 @@
 
  Each level consists of:  
    
- Floor Tiles  
+ <u>Floor Tiles</u>  
   
  <img width="128" height="128" alt="floortile_in_action" src="https://github.com/user-attachments/assets/390c37dc-b064-478e-adb9-08c15e3fa851" />  
   
- Player Start Position  
+ <u>Player Start Position</u>  
   
  <img width="128" height="128" alt="spawntile_in_action" src="https://github.com/user-attachments/assets/2cec7cb8-1d37-492b-8080-6e737cb40ab2" />  
   
- Wall Tiles  
+ <u>Wall Tiles</u>  
   
  <img width="128" height="128" alt="wall_in_action" src="https://github.com/user-attachments/assets/1fd6d73b-30e3-4f2b-9040-f18d8d2db126" />  
   
- Door  
+ <u>Door</u>  
   
  <img width="512" height="128" alt="door_in_action" src="https://github.com/user-attachments/assets/ba79b402-012c-4739-8ec9-6931f28b1396" />  
   
