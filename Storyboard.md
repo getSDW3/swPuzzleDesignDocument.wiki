@@ -48,7 +48,9 @@
  Devices:  
     
  - Laser Emitters: Fire a laser that extends until it hits something.  
- <img width="128" height="128" alt="emitter_lg" src="https://github.com/user-attachments/assets/67e94cad-e4a6-4667-b890-18027e419114" />   
+   
+<img width="256" height="128" alt="emmitter_in_action" src="https://github.com/user-attachments/assets/04d4d5d8-29c2-4861-8533-875115a64826" />
+
     
  - Mirrors: Reflect lasers at 90° angles.
     
