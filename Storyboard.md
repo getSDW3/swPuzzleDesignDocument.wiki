@@ -110,7 +110,7 @@
 
  ### 6. Advanced Mechanics (Later Levels)
 
- Color-coded Power: Only activate matching color devices.  
+ Color-coded Power: Power and lasers only activate matching color devices.*  
   
  <img width="384" height="384" alt="color_in_action" src="https://github.com/user-attachments/assets/bead392a-64db-4453-96d5-980471ae97ae" />  
    
