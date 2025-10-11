@@ -99,20 +99,22 @@
   
  Tiles/Objects:  
    
- - Laser Emitter (fixed)  
- - Button (fixed)  
+ - Laser Emitter (locked)  
+ - Button (locked)  
+ - Laser Receiver (locked)  
+ - Power Sockets  
  - 3 Mirrors  
- - Laser Receiver (fixed)  
- - Power Sockets
  - Door  
    
- Challenge: Avoid walls and use limited mirrors to complete the path.  
+ Challenge: Avoid walls and use limited mirrors to guide the laser and to open the door.  
 
  ### 6. Advanced Mechanics (Later Levels)
 
  Color-coded Power: Only activate matching color devices.  
+  
+ <img width="384" height="384" alt="color_in_action" src="https://github.com/user-attachments/assets/bead392a-64db-4453-96d5-980471ae97ae" />  
    
- Splitters: Divide one laser into multiple beams.  
+ Splitters: Divide one laser into multiple.  
 
  ### 7. Victory Screen
 
