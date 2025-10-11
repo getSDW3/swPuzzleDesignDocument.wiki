@@ -1,11 +1,11 @@
 # 🎮 Game Title: FraymeWork
 
-## 🧩 Game Concept
+# 🧩 Game Concept
  A tile-based puzzle adventure where the player navigates tile-based rooms, strategically placing and rotating devices (e.g. lasers, mirrors, buttons) to activate other devices and unlock doors leading to the next level.  
   
-## 📘 Storyboard Overview
+# 📘 Storyboard Overview
 
- ### 1. Start Screen
+ ## 1. Start Screen
 
  Visuals: Title logo, background depicting lasers bouncing off mirrors.  
    
@@ -13,7 +13,7 @@
    
  Music: Futuristic ambient tones.  
 
- ### 2. Tutorial Level
+ ## 2. Tutorial Level
 
  Objective: Teach basic movement and interaction.  
    
@@ -29,7 +29,7 @@
  - Power Sockets  
  - Doors  
   
- ### 3. Level Structure
+ ## 3. Level Structure
 
  Each level consists of the following:  
    
@@ -79,7 +79,7 @@
     
    <img width="128" height="128" alt="lock_in_action" src="https://github.com/user-attachments/assets/f644b492-e499-4111-a13b-3971975df3e0" />  
 
- ### 4. Gameplay Loop
+ ## 4. Gameplay Loop
 
  Explore the room.  
    
@@ -91,7 +91,7 @@
    
  Advance to the next level.  
 
- ### 5. Level Example: “Mirror Mindset”
+ ## 5. Level Example: “Mirror Mindset”
 
  Goal: Use mirrors to redirect a laser to a receiver.  
    
@@ -108,7 +108,7 @@
    
  Challenge: Avoid walls and use limited mirrors to guide the laser and to open the door.  
 
- ### 6. Advanced Mechanics (Later Levels)
+ ## 6. Advanced Mechanics (Later Levels)
 
  Color-coded Power: Power and lasers only activate matching color devices.*  
   
@@ -117,14 +117,14 @@
   
  Splitters: Divide one laser into multiple.  
 
- ### 7. Victory Screen
+ ## 7. Victory Screen
 
  Visuals: Door opens, player walks through.  
    
  Options: Next Level, Main Menu.  
    
 
- ### 8. Art Style
+ ## 8. Art Style
 
  Top-down 2D grid  
    
