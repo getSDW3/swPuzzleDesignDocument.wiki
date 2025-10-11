@@ -37,56 +37,49 @@
 
  ### 3. Level Structure
 
- Each level consists of:  
+ Each level consists of the following:  
    
- <u>Floor Tiles</u>  
+ <u>Floor Tiles</u>: Tiles which the player can move to.  
   
  <img width="128" height="128" alt="floortile_in_action" src="https://github.com/user-attachments/assets/390c37dc-b064-478e-adb9-08c15e3fa851" />  
   
- <u>Player Start Position</u>  
+ <u>Player Start Position</u>: Tile where the player starts  the level at.  
   
  <img width="128" height="128" alt="spawntile_in_action" src="https://github.com/user-attachments/assets/2cec7cb8-1d37-492b-8080-6e737cb40ab2" />  
   
- <u>Wall Tiles</u>  
+ <u>Wall Tiles</u>: Tiles that the player cannot move to.  
   
  <img width="128" height="128" alt="wall_in_action" src="https://github.com/user-attachments/assets/1fd6d73b-30e3-4f2b-9040-f18d8d2db126" />  
   
- <u>Door</u>  
+ <u>Door</u>: Opens when provided with power. Player beats the level by leaving through the opened door.  
   
  <img width="512" height="128" alt="door_in_action" src="https://github.com/user-attachments/assets/ba79b402-012c-4739-8ec9-6931f28b1396" />  
   
  Devices:  
-
-
     
- - <u>Laser Emitter</u>: Fire a laser that extends until it hits something.  
+ - <u>Laser Emitter</u>: When provided with power, fires a laser that extends until it hits something.  
    
    <img width="512" height="128" alt="emitter_in_action" src="https://github.com/user-attachments/assets/43ec4bc4-0464-4e59-87b5-c000bd74e9eb" />  
     
- - <u>Mirror</u>: Reflect lasers at 90° angles.  
+ - <u>Mirror</u>: Reflects lasers at 90° angles.  
     
    <img width="256" height="256" alt="mirror_in_action" src="https://github.com/user-attachments/assets/1a4de46b-a1d0-4118-891b-15e2d8c4b739" />  
   
- - <u>Button</u>: Provide power when activated by player or objects.  
+ - <u>Button</u>: Provides power when pressed by player or objects.  
   
    <img width="256" height="256" alt="button_in_action" src="https://github.com/user-attachments/assets/b43242cc-39db-4485-aea7-8065c2722733" />  
   
- - <u>Receiver</u>: Must be hit by a laser to generate power.  
+ - <u>Receiver</u>: Generates power when hit by a laser.  
   
    <img width="256" height="256" alt="receiver_in_action" src="https://github.com/user-attachments/assets/a8fcb167-7219-48d8-9484-97e9305722fd" />  
   
- - <u>Power Socket</u>: Transfer power to other connected power sockets and devices.  
+ - <u>Power Socket</u>: Transfers power to other connected power sockets and connected devices.  
   
    <img width="256" height="384" alt="socket_in_action" src="https://github.com/user-attachments/assets/f1524075-df95-4057-8a52-65615062789f" />  
   
- - <u>Locked Device</u>: Devices which start the level on a tile with a red outline are "locked" and cannot be picked up or moved.  
+ - <u>Locked Device</u>: Devices which start the level on this tile with are "locked" and cannot be moved.  
     
    <img width="128" height="128" alt="lock_in_action" src="https://github.com/user-attachments/assets/f644b492-e499-4111-a13b-3971975df3e0" />  
-  
-    
- Obstacles:  
- - Walls  
- - Lasers  
 
  ### 4. Gameplay Loop
 
