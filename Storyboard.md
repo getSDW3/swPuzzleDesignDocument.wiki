@@ -18,23 +18,17 @@
  Objective: Teach basic movement and interaction.  
    
  <img width="640" height="512" alt="example_tutorial" src="https://github.com/user-attachments/assets/45d80255-ccb7-45f8-a0af-d2f37fcf8d84" />  
-    
-    
- Tiles/Objects:  
    
- - Player Start Tile   
- - Button
- - Power Socket
- - Door
-   
- Mechanics Introduced: 
+ Player Mechanics Introduced: 
     
- - Walking with arrow/WASD keys.  
- - Pushing buttons.  
- - Activating power sockets.
- - Opening doors (via power sockets).
- - Picking up and placing devices.  
-
+ - Walking  
+ - Picking up and placing things  
+  
+ Puzzle Mechanics Introduced:  
+ - Buttons  
+ - Power Sockets  
+ - Doors  
+  
  ### 3. Level Structure
 
  Each level consists of the following:  
