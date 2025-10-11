@@ -67,7 +67,11 @@
   
  - <u>Button</u>: Provides power when pressed by player or objects.  
   
-   <img width="256" height="256" alt="button_in_action" src="https://github.com/user-attachments/assets/b43242cc-39db-4485-aea7-8065c2722733" />  
+   <img width="256" height="256" alt="button_in_action" src="https://github.com/user-attachments/assets/b43242cc-39db-4485-aea7-8065c2722733" />
+
+ - <u>Box</u>: Blocks lasers and presses buttons.  
+  
+   <img width="128" height="128" alt="box_in_action" src="https://github.com/user-attachments/assets/714a3b0e-243c-42e9-8cc5-8ad985f3c02d" />  
   
  - <u>Receiver</u>: Generates power when hit by a laser.  
   
