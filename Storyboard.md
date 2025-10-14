@@ -7,7 +7,9 @@
 
  ## 1. Start Screen
 
- Visuals: Title logo, background depicting lasers bouncing off mirrors.  
+ Title Logo:  
+ <img width="1792" height="640" alt="title" src="https://github.com/user-attachments/assets/5e2734ba-5926-4d22-ab60-5e67b774574e" />  
+ 
    
  Options: Start Game, Continue, Settings.  
    
