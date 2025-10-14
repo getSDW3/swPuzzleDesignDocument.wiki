@@ -9,10 +9,12 @@
 
  Title Logo:  
  <img width="448" height="160" alt="title" src="https://github.com/user-attachments/assets/34bb382f-e7c9-4b90-b811-2c2f47488333" />  
-   
- Options: Start Game, Continue, Settings.  
-   
- Music: Futuristic ambient tones.  
+
+ 
+
+ The text will be in a font more similar to the logo.
+
+ Settings screen will have volume setting.  
 
  ## 2. Tutorial Level
 
