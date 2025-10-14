@@ -19,23 +19,23 @@
 
  ## 2. Tutorial Level
 
- Objective: Teach basic movement and interaction.  
+ ### Objective: Teach basic movement and interaction.  
    
  <img width="640" height="512" alt="example_tutorial" src="https://github.com/user-attachments/assets/45d80255-ccb7-45f8-a0af-d2f37fcf8d84" />  
    
- Player Mechanics Introduced: 
+ ### Player Mechanics Introduced: 
     
  - Walking  
  - Picking up and placing things  
   
- Puzzle Mechanics Introduced:  
+ ### Puzzle Mechanics Introduced:  
  - Buttons  
  - Power Sockets  
  - Doors  
   
  ## 3. Level Structure
 
- Each level consists of the following:  
+ ### Each level consists of the following:  
    
  <u>Floor Tiles</u>: Tiles which the player can move to.  
   
@@ -53,7 +53,7 @@
   
  <img width="512" height="128" alt="door_in_action" src="https://github.com/user-attachments/assets/ba79b402-012c-4739-8ec9-6931f28b1396" />  
   
- Devices:  
+ ### Devices:  
     
  - <u>Laser Emitter</u>: When provided with power, fires a laser that extends until it hits something.  
    
@@ -97,11 +97,11 @@
 
  ## 5. Level Example: “Mirror Mindset”
 
- Goal: Use mirrors to redirect a laser to a receiver.  
+ ### Goal: Use mirrors to redirect a laser to a receiver.  
    
 <img width="640" height="512" alt="example_mirror" src="https://github.com/user-attachments/assets/96034b14-e083-4b87-8526-a6fe298fd438" />  
   
- Tiles/Objects:  
+ ### Tiles/Objects:  
    
  - Laser Emitter (locked)  
  - Button (locked)  
