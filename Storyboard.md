@@ -7,10 +7,11 @@
 
  ## 1. Start Screen
 
+ 
+ ![title_screen](https://github.com/user-attachments/assets/bec2c493-7761-44e0-8965-bdea2ff03a08)
+
  Title Logo:  
  <img width="448" height="160" alt="title" src="https://github.com/user-attachments/assets/34bb382f-e7c9-4b90-b811-2c2f47488333" />  
-
- 
 
  The text will be in a font more similar to the logo.
 
