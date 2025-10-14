@@ -8,8 +8,7 @@
  ## 1. Start Screen
 
  Title Logo:  
- <img width="1792" height="640" alt="title" src="https://github.com/user-attachments/assets/5e2734ba-5926-4d22-ab60-5e67b774574e" />  
- 
+ <img width="448" height="160" alt="title" src="https://github.com/user-attachments/assets/34bb382f-e7c9-4b90-b811-2c2f47488333" />  
    
  Options: Start Game, Continue, Settings.  
    
