@@ -37,7 +37,7 @@
 
  ### Each level consists of the following:  
    
- ### <u>Floor Tiles</u>: Tiles which the player can move to.  
+ <u>Floor Tiles</u>: Tiles which the player can move to.  
   
  <img width="128" height="128" alt="floortile_in_action" src="https://github.com/user-attachments/assets/390c37dc-b064-478e-adb9-08c15e3fa851" />  
   
