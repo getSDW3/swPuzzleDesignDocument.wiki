@@ -118,8 +118,15 @@
   
  <img width="384" height="384" alt="color_in_action" src="https://github.com/user-attachments/assets/bead392a-64db-4453-96d5-980471ae97ae" />  
   
+ Colored Glass: Changes a laser that passes through to the same color.
   
- Splitters: Divide one laser into multiple.  
+ Splitters: Divide one laser into multiple lasers.
+
+ Combiners: Combines multiple lasers into one laser.
+
+ Laser Strength: Lasers can now be either weak or strong. Has different implications for different devices.
+
+ 
 
  ## 7. Level Order  
   
