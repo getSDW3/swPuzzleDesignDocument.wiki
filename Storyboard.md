@@ -137,9 +137,9 @@
   
  Advanced Phase: (Color-Coded Power -> Colored Glass -> Splitter -> Combiner, Laser Strength) (in that order)  
  These are mechanics from the Advanced Mechanics section that may or may not be present in the final version of the game to be submitted for class.  
- I would start adding these in once I finish all the mechanics from the previous phases, as well as finish designing all of the levels that use the  
+ I would start adding these in once I finish all the mechanics from the previous phases, as well as finish designing all of the levels that use the
  other ones.  
- Since I like these mechanics and have some idea of how i might implement them, I think I would still try to add these mechanics in after the end of the  
+ Since I like these mechanics and have some idea of how i might implement them, I think I would still try to add these mechanics in after the end of the
  class if I don't finish them by the end.  
  
 
