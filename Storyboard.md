@@ -121,14 +121,35 @@
   
  Splitters: Divide one laser into multiple.  
 
- ## 7. Victory Screen
+ ## 7. Level Order  
+  
+ Each set of levels focuses on a certain mechanic.
+ One super easy level to introduce the level. 1 easy-medium difficulty level that pretty much only uses the mechanic. 1-2 medium-hard difficulty levels
+ that use the mechanic along with other previously introduced mechanics.
+
+ The order of introduction of each mechanic will be as follows:
+
+ Tutorial Phase: (Button, Box, Door, Power Socket, Emitter, Receiver)
+ These are all basic puzzle mechanics that will be a part of almost every puzzle, so they are introduced in the first few tutorial levels.
+
+ Normal Phase: (Mirror, Locked Tiles)
+ These are mechanics that will be present in the game.
+
+ Advanced Phase: (Color-Coded Power -> Colored Glass -> Splitter -> Combiner, Laser Strength) (in that order)
+ These are mechanics from the Advanced Mechanics section that may or may not be present in the final version of the game to be submitted for class.  
+ I would start adding these in once I finish all the mechanics from the previous phases, as well as finish designing all of the levels that use the other ones.  
+ Since I like these mechanics and have some idea of how i might implement them, I think I would still try to add these mechanics in after the end of the
+ class if I don't finish them by the end.  
+ 
+
+ ## 8. Victory Screen
 
  Visuals: Door opens, player walks through.  
    
  Options: Next Level, Main Menu.  
    
 
- ## 8. Art Style
+ ## 9. Art Style
 
  Top-down 2D grid  
    
